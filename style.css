@@ -1,0 +1,422 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    color:#1f2937;
+    background:radial-gradient(1200px 600px at 15% 0%, #ffffff 0%, #f6f4ef 55%);
+    line-height:1.55;
+    direction:rtl;
+    text-align:right;
+}
+header{
+    padding: 15px;
+    backdrop-filter:saturate(140%) blur(10px);
+    background:rgba(246,244,239,.85);
+    border-bottom:1px solid rgba(231,226,216,.6);
+}
+nav{
+    width:min(1200px, 92%);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-left{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.nav-left a{
+    color:rgba(31,41,55,.86);
+    padding:10px 8px;
+    border-radius:12px;
+    text-decoration:none;
+    font-size:18px;
+    transition:all .3s ease;
+}
+.nav-left a:hover{
+    background:rgba(255, 255, 255, 0.8);
+}
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.nav-buttons{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-right h1{
+    font-size:35px;
+    font-weight:900;
+    color:rgba(31,41,55,.92);
+}
+.btn{
+    background:linear-gradient(180deg, #2f6f5e, #245a4c);
+    display: inline-flex;
+    align-items: center;
+    text-align: center;
+    color:white;
+    box-shadow:0 10px 26px rgba(47,111,94,.22);
+    text-decoration: none;
+    padding:10px 14px;
+    border-radius:999px;
+    border:1px solid transparent;
+    font-weight:600;
+    font-size:14px;
+    transition:all .3s ease;
+}
+.btn:hover{
+    filter:brightness(1.2)
+}
+.btn-ghost{
+    background:transparent;
+    color:rgba(31,41,55,.92);
+    border:1px solid rgba(31,41,55,.14);
+    box-shadow:none;
+}
+.btn-ghost:hover{
+    background:rgba(31,41,55,.06);
+    box-shadow:0 10px 26px rgba(31,41,55,.12);
+}
+main{
+    width:min(1200px, 92%);
+    margin: 40px auto;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    padding: 40px 0;
+}
+.hero-content h2{
+    font-family:"Libre Baskerville", Georgia, serif;
+    font-size:44px;
+    line-height:1.12;
+    margin:0 0 12px;
+}
+.hero-content p{
+    font-size:18px;
+    color:rgba(31,41,55,.72);
+    margin-bottom: 24px;
+}
+.hero-buttons{
+    display: flex;
+    gap: 16px;
+}
+.hero-buttons .btn{
+    font-size:16px;
+    padding:12px 18px;
+}
+.hero-img{
+    width: 400px;
+    border-radius: 16px;
+}
+.hero-img img{
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+}
+.about{
+    background:#ffffff;
+    border:1px solid rgba(231,226,216,.9);
+    border-radius: 18px;
+    box-shadow:0 10px 30px rgba(31,41,55,.08);
+    padding:18px;
+    width: 80%;
+    margin: 0 auto;
+}
+.about h2{
+    font-family:"Libre Baskerville", Georgia, serif;
+    font-size:44px;
+    line-height:1.12;
+    margin:0 0 12px;
+}
+.about p{
+    font-size:18px;
+    color:rgba(31,41,55,.72);
+    margin-bottom: 24px;
+}
+.books{
+    margin-top: 30px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.books h2{
+    font-family:"Libre Baskerville", Georgia, serif;
+    font-size:44px;
+    
+    margin-top: 20px;
+  
+}
+.books p{
+    font-size:18px;
+    color:rgba(31,41,55,.72);
+    margin-bottom: 20px;
+    
+}
+.book-list{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.book-item{
+    background:#ffffff;
+    border:1px solid rgba(231,226,216,.9);
+    border-radius: 18px;
+    box-shadow:0 10px 30px rgba(31,41,55,.08);
+    padding: 18px;
+    width: 330px;
+    transition: all .3s ease;
+} 
+.book-item img{
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+.book-item:hover{
+    transform: translateY(-4px);
+    box-shadow:0 14px 40px rgba(31,41,55,.12);
+}
+.signin-main{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 60px auto;
+}
+.signin-section,
+.new-here-section{
+    height: fit-content;
+    background: #ffffff;
+    border: 1px solid rgba(231,226,216,.9);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(31,41,55,.08);
+    padding: 20px;
+    width: 480px;
+}
+.signin-section h2,
+.new-here-section h2{
+    font-family: "Libre Baskerville", Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #1f2937;
+}
+.signin-section p,
+.new-here-section p{
+    font-size: 16px;
+    color: rgba(31,41,55,.72);
+    margin-bottom: 24px;
+}
+.signin-form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.signin-form label{
+    font-weight: 600;
+    color: #1f2937;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+.signin-form input{
+    padding: 12px 16px;
+    border: 1px solid rgba(231,226,216,.9);
+    border-radius: 12px;
+    font-size: 15px;
+    font-family: inherit;
+    direction: rtl;
+    text-align: right;
+    transition: all .3s ease;
+}
+.signin-form input:focus{
+    outline: none;
+    border-color: #2f6f5e;
+    box-shadow: 0 0 0 3px rgba(47,111,94,.1);
+}
+.signin-form .btn{
+    padding: 12px 18px;
+    font-size: 16px;
+    margin-top: 8px;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.new-here-section a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 24px;
+}
+.book-detail-img{
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+.new-here-section .author-name{
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.72);
+    font-weight: 500;
+}
+.new-here-section.book-detail-section{
+    width: 300px;
+}
+.signin-section.book-detail-section{
+    width: 600px;
+}
+.signin-section.book-detail-section h2{
+    font-size: 36px;
+    text-align: center;
+}
+.signin-section.book-detail-section p{
+    font-size: 18px;
+   
+}
+footer{
+    padding: 15px;
+    text-align: center;
+   border-top:1px solid rgba(231,226,216,.9);
+  background:rgba(255,255,255,.50);
+    
+}
+@media (max-width: 768px){
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-right h1{
+        font-size: 28px;
+    }
+    .nav-left{
+        gap: 12px;
+    }
+    .nav-left a{
+        font-size: 14px;
+        padding: 8px 6px;
+    }
+    .nav-buttons{
+        gap: 8px;
+    }
+    .btn{
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 20px 0;
+    }
+    .hero-content h2{
+        font-size: 32px;
+    }
+    .hero-content p{
+        font-size: 16px;
+    }
+    .hero-buttons{
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .hero-img{
+        width: 100%;
+        max-width: 300px;
+    }
+    .about{
+        width: 95%;
+        padding: 15px;
+    }
+    .about h2{
+        font-size: 32px;
+    }
+    .about p{
+        font-size: 16px;
+    }
+    .books h2{
+        font-size: 32px;
+        text-align: center;
+    }
+    .books p{
+        font-size: 16px;
+    }
+    .book-list{
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    .book-item{
+        width: 100%;
+        max-width: 300px;
+        padding: 12px;
+    }
+    .signin-main{
+        flex-direction: column;
+        gap: 15px;
+        margin: 30px 15px;
+        max-width: 100%;
+    }
+    .signin-section,
+    .new-here-section{
+        width: 100%;
+        padding: 15px;
+    }
+    .signin-section h2,
+    .new-here-section h2{
+        font-size: 24px;
+    }
+    .signin-section p,
+    .new-here-section p{
+        font-size: 14px;
+    }
+    .signin-form input{
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+    .signin-form label{
+        font-size: 13px;
+    }
+    .signin-form .btn{
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+    .new-here-section.book-detail-section{
+        width: 100%;
+    }
+    .signin-section.book-detail-section{
+        width: 100%;
+    }
+    .signin-section.book-detail-section h2{
+        font-size: 28px;
+    }
+    .signin-section.book-detail-section p{
+        font-size: 16px;
+    }
+    .book-detail-img{
+        margin-bottom: 15px;
+    }
+    .new-here-section .author-name{
+        font-size: 16px;
+    }
+    footer{
+        padding: 10px;
+        font-size: 12px;
+    }
+    
+    main{
+        margin: 20px auto;
+    }
+}
