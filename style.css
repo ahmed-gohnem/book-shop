@@ -12,7 +12,10 @@ body{
     text-align:right;
 }
 header{
-    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 8px;
     backdrop-filter:saturate(140%) blur(10px);
     background:rgba(246,244,239,.85);
     border-bottom:1px solid rgba(231,226,216,.6);
@@ -420,3 +423,4 @@ footer{
         margin: 20px auto;
     }
 }
+
